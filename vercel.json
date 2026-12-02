@@ -2,6 +2,8 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
+    { "source": "/blog", "destination": "/", "permanent": false },
+    { "source": "/blog/:path*", "destination": "/", "permanent": false },
     { "source": "/krabi-tours", "destination": "https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours", "permanent": true },
     { "source": "/krabi-activities", "destination": "https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours", "permanent": true },
     { "source": "/krabi-activities/atv-adventure", "destination": "https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tour/krabi-1-hour-atv-adventure-through-mountain-trails-and-forest-paths", "permanent": true },
