@@ -70,48 +70,49 @@ a{color:#2E5C43}a:hover{color:#1F4330}
 .ph-tag{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);padding:5px 10px;border-radius:999px;background:rgba(255,255,255,.92);color:#2C4F6B;font-size:.6875rem;font-weight:500;line-height:1.35}
 
 /* nav (Jai Thai structure, Love Nature Krabi brand) */
-.nav{position:sticky;top:0;z-index:30;background:rgba(255,250,243,.96);backdrop-filter:blur(10px);border-bottom:1px solid rgba(239,231,218,.55)}
-.nav-in{display:flex;align-items:center;gap:16px;min-height:68px}
+.nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;height:64px;background:rgba(251,247,241,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:inset 0 -1px 0 #EFEAE1}
+.nav-in{display:flex;align-items:center;gap:16px;width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
 .nav-logo{display:flex;align-items:center;flex:none}
-.nav-logo img{height:52px;width:auto}
-.nav-links{display:none;align-items:center;gap:0;margin-left:clamp(16px,2.2cqi,30px)}
+.nav-logo img{width:48px;height:48px;object-fit:contain;padding:4px;border-radius:8px;background:#FFFFFF}
+.nav-links{display:none;align-items:center;gap:22px}
 .ni{position:relative;display:flex}
-.nl{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:0 13px;border:0;background:none;font-family:inherit;font-size:1.0625rem;font-weight:400;line-height:1;color:#2C4F6B;text-decoration:none;white-space:nowrap;cursor:pointer;transition:color .25s ease}
-.nl:hover,.ni:hover>.nl,.ni:focus-within>.nl{color:#2E5C43}
-.nl[aria-current="page"]{font-weight:600}
-.nl .chev{transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.nl{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0;border:0;background:none;font-family:inherit;font-size:13px;font-weight:400;line-height:1;color:#2C4F6B;opacity:.85;text-decoration:none;white-space:nowrap;cursor:pointer;transition:opacity .2s ease}
+.nl:hover,.ni:hover>.nl,.ni:focus-within>.nl{opacity:1}
+.nl[aria-current="page"],.nl[data-cur]{font-weight:500;opacity:1;background:linear-gradient(currentColor,currentColor) left 0 top calc(50% + 8px)/100% 1.5px no-repeat}
+.nl .chev{width:12px;height:12px;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
 .ni:hover>.nl .chev,.ni:focus-within>.nl .chev{transform:rotate(180deg)}
-.dd{position:absolute;top:calc(100% + 8px);left:50%;min-width:236px;padding:10px;border-radius:18px;background:#FFFFFF;border:1px solid #EFE7DA;box-shadow:0 26px 50px -22px rgba(31,45,54,.4);opacity:0;visibility:hidden;transform:translate(-50%,8px);transition:opacity .25s ease,transform .3s cubic-bezier(.2,.7,.2,1),visibility .25s}
+.dd{position:absolute;top:calc(100% + 6px);left:50%;min-width:200px;padding:8px;border-radius:14px;background:#FFFFFF;border:1px solid #EFEAE1;box-shadow:0 26px 50px -22px rgba(31,45,54,.4);opacity:0;visibility:hidden;transform:translate(-50%,8px);transition:opacity .25s ease,transform .3s cubic-bezier(.2,.7,.2,1),visibility .25s}
 .dd::before{content:"";position:absolute;left:0;right:0;top:-12px;height:12px}
 .ni:hover>.dd,.ni:focus-within>.dd{opacity:1;visibility:visible;transform:translate(-50%,0)}
-.dd a{display:flex;align-items:center;min-height:44px;padding:0 16px;border-radius:12px;font-size:.9375rem;color:#3A4A55;text-decoration:none;white-space:nowrap;transition:background-color .2s ease,color .2s ease}
-.dd a:hover{background:#FFFAF3;color:#2E5C43}
-.dd-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4px;min-width:440px}
-.dd .dd-all{grid-column:1/-1;font-weight:600;color:#2C4F6B;margin-bottom:6px}
-.dd-r{left:auto;right:0;transform:translate(0,8px)}
-.ni:hover>.dd-r,.ni:focus-within>.dd-r{transform:translate(0,0)}
-.nav-right{display:flex;align-items:center;gap:10px;margin-left:auto}
-.nav-right .btn{min-height:44px;padding:0 20px;font-size:.9375rem}
-.nav-acct{display:none}
-.nav-acct>.nl{font-weight:600}
+.dd a{display:flex;align-items:center;min-height:40px;padding:0 14px;border-radius:10px;font-size:13px;color:#2C4F6B;text-decoration:none;white-space:nowrap;transition:background-color .2s ease}
+.dd a:hover{background:#FBF7F1}
+.dd-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:4px;min-width:380px}
+.dd .dd-all{grid-column:1/-1;font-weight:500;margin-bottom:4px}
+.nav-right{display:flex;align-items:center;gap:22px;margin-left:auto}
+.nav-right>.btn{display:none;min-height:40px;padding:0 18px;font-size:13px}
+.nl.nav-acct{display:none;font-weight:500;opacity:1}
 .menu{position:static}
-.menu summary{list-style:none;display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;border:1.5px solid transparent;color:#2C4F6B;cursor:pointer;transition:border-color .25s ease}
+.menu summary{list-style:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:44px;height:44px;margin-right:-13px;color:#2C4F6B;cursor:pointer}
 .menu summary::-webkit-details-marker{display:none}
-.menu .ic-x{display:none}
-.menu[open] .ic-m{display:none}
-.menu[open] .ic-x{display:block}
-.menu[open] summary{border-color:#C9D3DA}
-.mm{position:absolute;left:0;right:0;top:100%;display:flex;flex-direction:column;gap:20px;max-height:calc(100vh - 68px);overflow-y:auto;overscroll-behavior:contain;padding:20px clamp(20px,5cqi,56px) 32px;background:#2C4F6B;color:#FFFFFF;box-shadow:0 30px 50px -24px rgba(18,38,52,.6);animation:lnk-open .35s cubic-bezier(.2,.7,.2,1)}
-.mm-main{display:flex;flex-direction:column}
-.mm-main a{display:flex;align-items:center;min-height:48px;font-weight:600;font-size:1.375rem;line-height:1.2;color:#FFFFFF;text-decoration:none}
-.mm-sec{display:flex;flex-direction:column;gap:4px;padding-top:20px;border-top:1px solid rgba(255,255,255,.16)}
-.mm-h{font-size:.6875rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#B9C9D4;margin-bottom:2px}
+.menu .mb{width:18px;height:2px;background:currentColor}
+.menu .mx{display:none;font-size:16px;line-height:1}
+.menu[open] summary{position:absolute;z-index:2;top:22px;right:20px;width:34px;margin:0;border:1px solid rgba(255,255,255,.3);border-radius:999px;color:#FFFFFF}
+.menu[open] .mb{display:none}
+.menu[open] .mx{display:block}
+.mm{position:absolute;z-index:1;left:0;right:0;top:0;height:var(--vh,100dvh);display:flex;flex-direction:column;overflow-y:auto;overscroll-behavior:contain;padding:20px;background:#2C4F6B;color:#FFFFFF;animation:lnk-open .3s cubic-bezier(.2,.7,.2,1)}
+.mm-top{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding-right:44px}
+.mm-acct{display:inline-flex;align-items:center;gap:7px;height:44px;padding:0 16px;border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:13px;font-weight:500;line-height:1;color:#FFFFFF;text-decoration:none;white-space:nowrap}
+.mm-main{display:flex;flex-direction:column;gap:4px;margin-top:40px}
+.mm-main a{font-size:22px;font-weight:600;line-height:1.75;color:#FFFFFF;text-decoration:none}
+.mm-sec{display:flex;flex-direction:column;gap:4px;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12)}
+.mm-h{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:4px}
 .mm-list{display:grid;grid-template-columns:minmax(0,1fr);column-gap:16px}
 .mm-two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.mm-list a{display:flex;align-items:center;min-height:44px;font-size:1rem;line-height:1.3;color:#F1F5F7;text-decoration:none}
-.mm a:hover{color:#FBE3B4}
-.mm .btn{width:100%}
+.mm-list a{display:flex;align-items:center;min-height:40px;font-size:13px;line-height:1.3;color:rgba(255,255,255,.75);text-decoration:none}
+.mm a:hover{color:#FFFFFF}
+.mm .btn{width:100%;margin-top:28px;flex:none}
 .mm .btn:hover{color:#1F4330}
+.mm-note{margin:auto 0 0;padding-top:32px;font-size:13px;line-height:1.7;color:rgba(255,255,255,.65)}
 
 /* hero */
 .hero{position:relative;overflow:hidden;background:#1F3D52;color:#FFFFFF;display:flex;align-items:flex-end;min-height:700px}
@@ -378,31 +379,27 @@ a{color:#2E5C43}a:hover{color:#1F4330}
 @media (prefers-reduced-motion:reduce){.jtb-go,.jtb-go svg{transition:none}}
 
 /* footer (Jai Thai structure, Love Nature Krabi brand) */
-.foot{background:#2C4F6B;color:#DCE6EC;padding:clamp(48px,7cqi,84px) 0 28px;font-size:.9375rem}
-.foot-top{display:grid;grid-template-columns:minmax(0,1fr);gap:40px}
-.foot-brand{display:flex;flex-direction:column;gap:16px;align-items:flex-start}
-.foot-logo{display:inline-flex;padding:10px 18px;border-radius:18px;background:#FFFAF3}
-.foot-logo img{height:64px;width:auto}
-.foot-tag{font-size:1.0625rem;color:#FFFFFF}
-.foot-meta{display:flex;flex-direction:column;gap:2px;font-size:.875rem;color:#C5D3DC}
-.foot-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 24px}
-.foot-col{display:flex;flex-direction:column;gap:32px;min-width:0}
-.foot-wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:24px}
-.fl-w{flex-wrap:wrap;column-gap:.3em}
-.fl-w span{white-space:nowrap}
-.fg{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
-.fh{font-size:.75rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#B9C9D4;margin-bottom:8px}
-.fl{display:inline-flex;align-items:center;min-height:44px;line-height:1.35;color:#F1F5F7;text-decoration:none;overflow-wrap:anywhere;transition:color .25s ease}
-.fl:hover{color:#FBE3B4}
-.fnote{display:inline-flex;align-items:center;min-height:44px;color:#C5D3DC}
-.foot-b{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;margin-top:clamp(36px,5cqi,56px);padding-top:22px;border-top:1px solid rgba(255,255,255,.16);font-size:.875rem;color:#C5D3DC}
-.foot-legal{display:flex;flex-wrap:wrap;gap:0 24px}
-.foot-legal .fl{color:#C5D3DC}
-.foot-legal .fl:hover{color:#FBE3B4}
-.pjt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px 0 16px;border-radius:999px;border:1px solid #ECE6D9;background:#F9F6EF;color:#2E4F8C;text-decoration:none;transition:background-color .25s ease}
-.pjt:hover{background:#FFFFFF;color:#2E4F8C}
-.pjt svg{width:17px;height:20px;flex:none;display:block}
-.pjt .jtb-name{font-size:13px}
+.foot{background:#2C4F6B;color:rgba(255,255,255,.75);padding:56px 0 28px;font-size:13px;line-height:1.7}
+.foot-in{max-width:1160px;margin:0 auto;padding:0 20px}
+.foot-logo{display:inline-flex;align-items:center;gap:10px;color:#FFFFFF;text-decoration:none}
+.foot-logo img{width:30px;height:30px;object-fit:contain;padding:2px;border-radius:8px;background:#FFFFFF}
+.foot-logo span{font-size:17px;font-weight:600;letter-spacing:-.01em}
+.foot-desc{margin:14px 0 0;max-width:448px;color:rgba(255,255,255,.65)}
+.foot-ver{display:flex;align-items:center;gap:10px;margin-top:18px}
+.foot-ver i{flex:none;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);display:flex;align-items:center;justify-content:center;color:#FFFFFF}
+.foot-ver svg,.foot-pjt svg{width:13px;height:15px;flex:none;display:block}
+.foot-ver span{font-size:12px;color:rgba(255,255,255,.65)}
+.foot-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px;margin-top:40px}
+.fg{display:flex;flex-direction:column;min-width:0}
+.fh{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.45);margin-bottom:12px}
+.fl{padding:3px 0;color:rgba(255,255,255,.75);text-decoration:none;overflow-wrap:anywhere;transition:color .2s ease}
+.fl:hover{color:#FFFFFF}
+.fnote{padding:3px 0;max-width:260px;color:rgba(255,255,255,.65)}
+.foot-b{display:flex;flex-direction:column;align-items:flex-start;gap:14px;margin-top:44px;padding-top:22px;border-top:1px solid rgba(255,255,255,.12);font-size:12px;color:rgba(255,255,255,.55)}
+.foot-legal{display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot-legal .fl{padding:0;color:rgba(255,255,255,.55)}
+.foot-legal .fl:hover{color:#FFFFFF}
+.foot-pjt{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);font-size:11px;color:#FFFFFF;text-decoration:none}
 
 /* reveal on scroll */
 .lnk[data-js] [data-rv]{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
@@ -413,11 +410,7 @@ a{color:#2E5C43}a:hover{color:#1F4330}
 
 /* tablet and up */
 @container lnk (min-width:720px){
-.nav-logo img{height:50px}
-.nav-in{min-height:64px}
-.mm{max-height:calc(100vh - 64px)}
 .foot-cols{grid-template-columns:repeat(3,minmax(0,1fr))}
-.foot-wide{grid-column:auto;display:flex}
 .hero-btns{width:auto}
 .hero-btns .btn{flex:0 0 auto}
 .split-head{flex-direction:row;align-items:flex-end}
@@ -432,8 +425,9 @@ a{color:#2E5C43}a:hover{color:#1F4330}
 }
 /* desktop */
 @container lnk (min-width:1024px){
-.foot-top{grid-template-columns:minmax(0,.6fr) minmax(0,1.6fr);gap:56px}
-.foot-cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.3fr)}
+.foot-top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:64px}
+.foot-cols{grid-template-columns:auto auto 260px;gap:72px;margin-top:0}
+.foot-b{flex-direction:row;align-items:center;justify-content:space-between}
 .hero{min-height:660px;align-items:center}
 .hero-shade{background:linear-gradient(90deg,rgba(18,38,52,.86) 0%,rgba(18,38,52,.62) 42%,rgba(18,38,52,.12) 78%,rgba(18,38,52,.05) 100%)}
 .badge{display:block}
@@ -451,8 +445,10 @@ a{color:#2E5C43}a:hover{color:#1F4330}
 .faq .head{position:sticky;top:112px;align-self:start}
 }
 @container lnk (min-width:1100px){
+.nav-in{gap:26px}
 .nav-links{display:flex}
-.nav-acct{display:flex}
+.nl.nav-acct{display:inline-flex}
+.nav-right>.btn{display:inline-flex}
 .menu{display:none}
 }
 @media (prefers-reduced-motion:reduce){
@@ -463,10 +459,10 @@ a{color:#2E5C43}a:hover{color:#1F4330}
 }
 
 /* ---------- shared sub-page styles ---------- */
-.nl[data-cur]{font-weight:600}
-.dd a[aria-current="page"]{background:#FFFAF3;color:#2E5C43;font-weight:600}
-.mm a[aria-current="page"]{color:#FBE3B4}
-.fl[aria-current="page"]{color:#FBE3B4}
+.dd a[aria-current="page"]{background:#FBF7F1;font-weight:500}
+.mm a[aria-current="page"]{color:#FFFFFF}
+.mm-list a[aria-current="page"]{font-weight:600}
+.fl[aria-current="page"]{color:#FFFFFF}
 .crumbs{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;font-size:.875rem;color:#51626D}
 .crumbs a{display:inline-flex;align-items:center;min-height:44px;color:#51626D;text-decoration:none;transition:color .25s ease}
 .crumbs a:hover{color:#2E5C43}
@@ -575,11 +571,11 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <div class="lnk" data-lnk="1">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
-<div class="wrap nav-in">
+<div class="nav-in">
 <a class="nav-logo" href="/" aria-label="Love Nature Krabi, home"><img src="/assets/logo.png" alt="Love Nature Krabi Travel and Tour" width="394" height="254" srcset="/assets/logo-120.webp 120w, /assets/logo-240.webp 240w, /assets/logo-394.webp 394w" sizes="(max-width: 719px) 21vw, 78px"></a>
 <nav class="nav-links" aria-label="Main">
-<a class="nl" href="/">Home</a>
-<a class="nl" href="https://lovenaturekrabi.jaithaitravel.com">Tours</a>
+<a class="nl" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours">Tours</a>
+<a class="nl" href="/about">About Us</a>
 <div class="ni">
 <button class="nl" type="button" aria-haspopup="true" data-cur="1">Destinations<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 <div class="dd dd-2">
@@ -599,7 +595,6 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <div class="ni">
 <button class="nl" type="button" aria-haspopup="true">Resources<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
 <div class="dd">
-<a href="/about">About Us</a>
 <a href="/blog">Blog</a>
 <a href="/faqs">FAQs</a>
 </div>
@@ -607,22 +602,21 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <a class="nl" href="/contact">Contact</a>
 </nav>
 <div class="nav-right">
-<div class="ni nav-acct">
-<button class="nl" type="button" aria-haspopup="true">Account<svg class="chev" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></button>
-<div class="dd dd-r">
-<a href="https://lovenaturekrabi.jaithaitravel.com">Sign In</a>
-<a href="https://lovenaturekrabi.jaithaitravel.com">Create Account</a>
-<a href="https://lovenaturekrabi.jaithaitravel.com">My Bookings</a>
-</div>
-</div>
-<a class="btn btn-g" href="https://lovenaturekrabi.jaithaitravel.com">Book a tour</a>
+<a class="nl nav-acct" href="https://www.jaithaitravel.com/customer/login">Jai Thai Account</a>
+<a class="btn btn-g" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours">Book a tour</a>
 <details class="menu">
-<summary aria-label="Menu"><svg class="ic-m" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M3 9h18"></path><path d="M3 15h18"></path></svg><svg class="ic-x" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"></path><path d="M18 6L6 18"></path></svg></summary>
+<summary aria-label="Menu"><span class="mb" aria-hidden="true"></span><span class="mb" aria-hidden="true"></span><span class="mx" aria-hidden="true">&#10005;</span></summary>
 <nav class="mm" aria-label="Mobile">
+<div class="mm-top">
+<a class="nav-logo" href="/" aria-label="Love Nature Krabi, home"><img src="/assets/logo.png" alt="Love Nature Krabi Travel and Tour" width="394" height="254" srcset="/assets/logo-120.webp 120w, /assets/logo-240.webp 240w, /assets/logo-394.webp 394w" sizes="(max-width: 719px) 7vw, 26px"></a>
+<a class="mm-acct" href="https://www.jaithaitravel.com/customer/login"><svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8" cy="5.4" r="2.6"></circle><path d="M2.8 13.6c.7-2.6 2.8-4 5.2-4s4.5 1.4 5.2 4"></path></svg>Jai Thai Account</a>
+</div>
 <div class="mm-main">
-<a href="/">Home</a>
-<a href="https://lovenaturekrabi.jaithaitravel.com">Tours</a>
+<a href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours">Tours</a>
+<a href="/about">About Us</a>
 <a href="/destinations">Destinations</a>
+<a href="/blog">Blog</a>
+<a href="/faqs">FAQs</a>
 <a href="/contact">Contact</a>
 </div>
 <div class="mm-sec">
@@ -640,23 +634,8 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <a href="/destinations/tiger-cave-temple">Tiger Cave Temple</a>
 </div>
 </div>
-<div class="mm-sec">
-<span class="mm-h">Resources</span>
-<div class="mm-list">
-<a href="/about">About Us</a>
-<a href="/blog">Blog</a>
-<a href="/faqs">FAQs</a>
-</div>
-</div>
-<div class="mm-sec">
-<span class="mm-h">Account</span>
-<div class="mm-list">
-<a href="https://lovenaturekrabi.jaithaitravel.com">Sign In</a>
-<a href="https://lovenaturekrabi.jaithaitravel.com">Create Account</a>
-<a href="https://lovenaturekrabi.jaithaitravel.com">My Bookings</a>
-</div>
-</div>
-<a class="btn btn-w" href="https://lovenaturekrabi.jaithaitravel.com">Book a tour</a>
+<a class="btn btn-w" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours">Book a tour</a>
+<p class="mm-note">Book directly with Love Nature Krabi Travel and Tour</p>
 </nav>
 </details>
 </div>
@@ -674,7 +653,7 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <h1 class="disp dt-h1" data-rv="1" style="transition-delay: .06s">Surin Islands tour: snorkelling in a national park</h1>
 <p class="lead" data-rv="1" style="transition-delay: .12s">Five islands far out in the Andaman Sea. A snorkelling day first and a beach day second.</p>
 <div class="hero-btns" data-rv="1" style="transition-delay: .18s">
-<a class="btn btn-g" href="https://lovenaturekrabi.jaithaitravel.com">See our Surin Islands tour <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn-g" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours">See our Surin Islands tour <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
 <a class="btn btn-l" href="#tours">Our tours here</a>
 </div>
 <div class="dt-stats" data-rv="1" style="transition-delay: .24s"><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>About 60 km offshore</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Mu Ko Surin National Park</span><span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Open part of the year</span></div>
@@ -704,10 +683,10 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 </div>
 
 <div class="cards" style="margin-top: clamp(28px,4cqi,44px)">
-<div class="tc" data-rv="1"><div class="tc-ph"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg><span>[Tour photo]</span></div><div class="tc-b"><span class="tc-t">[Tour name goes here, usually running over two lines]</span><span class="tc-m">[0 hrs] &middot; [Pickup area] &middot; Joined Group</span><div class="tc-op"><img loading="lazy" decoding="async" class="tc-logo" src="/assets/logo.png" alt="" width="394" height="254" srcset="/assets/logo-120.webp 120w, /assets/logo-240.webp 240w, /assets/logo-394.webp 394w" sizes="(max-width: 719px) 7vw, 26px"><span class="tc-opn">Love Nature Krabi Travel and Tour</span><img loading="lazy" decoding="async" class="tc-j" src="/assets/jai-thai-mark.png" alt="Jai Thai" width="46" height="42"><span class="tc-r"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg> <!--g:rating-->4.5<!--/g--> <i>(<!--g:count-->88<!--/g-->)</i></span></div></div><div class="tc-f"><span class="tc-price">From <b>&#3647;[0,000]</b> <i>/person</i></span><a class="tc-btn" href="#">Book now</a></div></div>
+<div class="tc" data-rv="1"><div class="tc-ph"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"></path><circle cx="12" cy="13" r="3.5"></circle></svg><span>[Tour photo]</span></div><div class="tc-b"><span class="tc-t">[Tour name goes here, usually running over two lines]</span><span class="tc-m">[0 hrs] &middot; [Pickup area] &middot; Joined Group</span><div class="tc-op"><img loading="lazy" decoding="async" class="tc-logo" src="/assets/logo.png" alt="" width="394" height="254" srcset="/assets/logo-120.webp 120w, /assets/logo-240.webp 240w, /assets/logo-394.webp 394w" sizes="(max-width: 719px) 26vw, 99px"><span class="tc-opn">Love Nature Krabi Travel and Tour</span><img loading="lazy" decoding="async" class="tc-j" src="/assets/jai-thai-mark.png" alt="Jai Thai" width="46" height="42"><span class="tc-r"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"></path></svg> <!--g:rating-->4.5<!--/g--> <i>(<!--g:count-->88<!--/g-->)</i></span></div></div><div class="tc-f"><span class="tc-price">From <b>&#3647;[0,000]</b> <i>/person</i></span><a class="tc-btn" href="#">Book now</a></div></div>
 </div>
 <p class="muted" data-rv="1" style="margin-top: 20px; max-width: 680px">Hotel transfers, a guide, snorkelling gear, lunch, snacks and drinks, the national park entrance fee and insurance are included.</p>
-<div class="center" data-rv="1"><a class="btn btn-g" href="https://lovenaturekrabi.jaithaitravel.com">See our Surin Islands tour <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
+<div class="center" data-rv="1"><a class="btn btn-g" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours">See our Surin Islands tour <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
 </div>
 </section>
 <section class="sec cream" id="transfers" style="padding-top: 0">
@@ -715,7 +694,7 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <div class="xfer" data-rv="1"><img loading="lazy" decoding="async" class="xfer-logo" src="/assets/jai-thai-logo.svg" alt="Jai Thai Travel"><div class="xfer-copy"><span class="xfer-t">Need a transfer?</span><p>We do not run transfers ourselves. Book yours with Jai Thai Travel, a network of small local operators working together, all held to the same quality standard.</p></div><a class="btn btn-g" href="https://www.jaithaitravel.com/transfers" target="_blank" rel="noopener">Find your transfer <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a></div>
 </div>
 </section>
-<section class="sec" id="p316">
+<section class="sec" id="p151">
 <div class="wrap">
 <div class="head" style="margin-bottom: 0">
 <span class="eyebrow" data-rv="1">The day in order</span>
@@ -728,7 +707,7 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 </div>
 </div>
 </section>
-<section class="sec cream" id="g302">
+<section class="sec cream" id="g826">
 <div class="wrap">
 <div class="head">
 <span class="eyebrow" data-rv="1">Why visit</span>
@@ -754,7 +733,7 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <div class="dt-map mapbox" data-rv="r"><iframe src="https://www.google.com/maps?q=Mu+Ko+Surin+National+Park%2C+Thailand&amp;output=embed" title="Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
 </div>
 </section>
-<section class="sec cream" id="p195">
+<section class="sec cream" id="p222">
 <div class="wrap">
 <div class="head" style="margin-bottom: 0">
 <span class="eyebrow" data-rv="1">Our honest guide</span>
@@ -836,7 +815,7 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <h2 class="disp h2">Snorkel the Surin Islands</h2>
 <p class="lead">The season is open. Give us your Khao Lak hotel and a date, and we will plan the rest.</p>
 <div class="hero-btns">
-<a class="btn btn-w" href="https://lovenaturekrabi.jaithaitravel.com">See our Surin Islands tour <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+<a class="btn btn-w" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours">See our Surin Islands tour <svg class="arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
 <a class="btn btn-l" href="https://wa.me/66964075194">Ask us on WhatsApp</a>
 </div>
 </div>
@@ -844,32 +823,23 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 </section>
 </main>
 <footer class="foot">
-<div class="wrap">
+<div class="foot-in">
 <div class="foot-top">
 <div class="foot-brand">
-<a class="foot-logo" href="/" aria-label="Love Nature Krabi, home"><img loading="lazy" decoding="async" src="/assets/logo.png" alt="Love Nature Krabi Travel and Tour" width="394" height="254" srcset="/assets/logo-120.webp 120w, /assets/logo-240.webp 240w, /assets/logo-394.webp 394w" sizes="(max-width: 719px) 26vw, 99px"></a>
-<span class="foot-tag">The best friend on your journey.</span>
-<div class="foot-meta"><span>211 Ao Nang, Mueang Krabi District, Krabi 81000, Thailand</span><span>TAT licence 33/10148</span></div>
+<a class="foot-logo" href="/"><img loading="lazy" decoding="async" src="/assets/logo.png" alt="" width="394" height="254" srcset="/assets/logo-120.webp 120w, /assets/logo-240.webp 240w, /assets/logo-394.webp 394w" sizes="100vw"><span>Love Nature Krabi Travel and Tour</span></a>
+<p class="foot-desc">Discover Tambon Ao Nang's finest experiences with expertly curated tours.</p>
+<div class="foot-ver"><i><svg viewBox="0 0 97 113.94" aria-hidden="true"><path fill="currentColor" d="M91.36,0H36.47V12.54H85.09V72.26a28.36,28.36,0,0,1-.59,5.79c-.08.41-.16.83-.28,1.24a28.63,28.63,0,0,1-4,9,.67.67,0,0,0-.09.14c-.21.31-.42.63-.66.94s-.48.65-.75,1-.47.59-.72.88l-.14.16c-.23.28-.48.55-.74.81a10.22,10.22,0,0,1-.86.88c-.29.3-.59.58-.89.84s-.6.54-.92.79l0,0c-.3.25-.61.49-.93.73s-.65.49-1,.72c-.66.46-1.34.9-2,1.3a31.6,31.6,0,0,1-3.35,1.66l-1,.37c-.24.09-.48.18-.73.25a7.62,7.62,0,0,1-.88.3l-.49.14c-.29.09-.57.18-.86.24a2,2,0,0,1-.23.06c-.39.1-.79.19-1.18.27s-.8.16-1.2.22-1,.15-1.49.2a27.63,27.63,0,0,1-3.16.18H53.66a42.48,42.48,0,0,1-10.31-1.23l-1.18-.31-.74-.21h0l-1.24-.39-1.32-.45a49.46,49.46,0,0,1-9.4-4.62c-.79-.49-1.56-1-2.34-1.59a53.49,53.49,0,0,1-8.44-7.53l-.48-.51c-3-3.56-4.7-6.74-5.4-10a12.23,12.23,0,0,1,1.82-9.29,10.52,10.52,0,0,1,6.69-4.74c2.75-.54,6.37-.52,10.12,4.33q.21.27.39.54l.3.43a6.27,6.27,0,0,0,9.76.56c.45-.5.89-1,1.32-1.52a20.85,20.85,0,0,1,1.88-2,9.55,9.55,0,0,1,8.49-2.32,10.62,10.62,0,0,1,7.35,6.27A12.45,12.45,0,0,1,60.66,78c-1,2.17-7.14,10.23-11.49,15.57a33.31,33.31,0,0,0,4.49.29H55c.39,0,.73,0,1,0a21.29,21.29,0,0,0,11.36-3.26A55.74,55.74,0,0,0,72,83.42a25.21,25.21,0,0,0,.38-21.78A23.11,23.11,0,0,0,56.24,48.29,22.08,22.08,0,0,0,37.35,53a21.08,21.08,0,0,0-18.47-4.72A23,23,0,0,0,4.13,58.4,24.92,24.92,0,0,0,.54,77.23c1.17,5.36,3.75,10.29,8.17,15.51l.16.2.57.61a65.16,65.16,0,0,0,13.35,11.26c13.42,8.43,25,9.13,30.72,9.13l1.72,0H56A41.72,41.72,0,0,0,97.63,72.26V0Z"></path></svg></i><span>Verified Jai Thai operator</span></div>
 </div>
 <div class="foot-cols">
-<div class="foot-col">
-<div class="fg"><span class="fh">Explore</span><a class="fl" href="/">Home</a><a class="fl" href="https://lovenaturekrabi.jaithaitravel.com">Tours</a><a class="fl" href="/destinations">Destinations</a><a class="fl" href="/contact">Contact</a></div>
-<div class="fg"><span class="fh">Resources</span><a class="fl" href="/about">About Us</a><a class="fl" href="/blog">Blog</a><a class="fl" href="/faqs">FAQs</a></div>
-<div class="fg"><span class="fh">Account</span><a class="fl" href="https://lovenaturekrabi.jaithaitravel.com">Sign In</a><a class="fl" href="https://lovenaturekrabi.jaithaitravel.com">Create Account</a><a class="fl" href="https://lovenaturekrabi.jaithaitravel.com">My Bookings</a></div>
-</div>
-<div class="foot-col">
-<div class="fg"><span class="fh">Destinations</span><a class="fl" href="/destinations/4-islands">4 Islands</a><a class="fl" href="/destinations/ao-thalane-mangrove">Ao Thalane Mangrove</a><a class="fl" href="/destinations/hong-islands">Hong Islands</a><a class="fl" href="/destinations/khao-lak">Khao Lak</a><a class="fl" href="/destinations/klang-cave">Klang Cave</a><a class="fl" href="/destinations/klong-muang">Klong Muang</a><a class="fl" href="/destinations/koh-phi-phi-islands">Koh Phi Phi Islands</a><a class="fl" href="/destinations/railay-beach">Railay Beach</a><a class="fl" href="/destinations/surin-islands" aria-current="page">Surin Islands</a><a class="fl" href="/destinations/tiger-cave-temple">Tiger Cave Temple</a></div>
-</div>
-<div class="foot-col foot-wide">
-<div class="fg"><span class="fh">Contact us</span><a class="fl" href="mailto:contact@lovenaturekrabi.com">contact@<wbr>lovenaturekrabi.com</a><a class="fl fl-w" href="https://wa.me/66964075194">WhatsApp <span>+66 96 407 5194</span></a><a class="fl fl-w" href="https://wa.me/31616202209">WhatsApp <span>+31 6 16202209</span></a><span class="fnote">Online 24/7. Office open 7am to 10pm, every day</span></div>
-<div class="fg"><span class="fh">Follow us</span><a class="fl" href="https://instagram.com/lovenature_krabi/">Instagram</a><a class="fl" href="https://www.tiktok.com/@lovenaturekrabi">TikTok</a><a class="fl" href="https://facebook.com/people/Love-Nature-Krabi/100087510813796/">Facebook</a></div>
-</div>
+<div class="fg"><span class="fh">Explore</span><a class="fl" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tours">Tours</a><a class="fl" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/help">Help Center</a><a class="fl" href="/about">About Us</a><a class="fl" href="/destinations">Destinations</a><a class="fl" href="/contact">Contact</a><a class="fl" href="/blog">Blog</a><a class="fl" href="/faqs">FAQs</a></div>
+<div class="fg"><span class="fh">Account</span><a class="fl" href="https://jaithaitravel.com/customer/login?from=love-nature-krabi-travel-and-tour">Sign In</a><a class="fl" href="https://jaithaitravel.com/customer/register?from=love-nature-krabi-travel-and-tour">Create Account</a><a class="fl" href="https://jaithaitravel.com/dashboard/bookings?from=love-nature-krabi-travel-and-tour">My Bookings</a></div>
+<div class="fg"><span class="fh">Contact Us</span><a class="fl" href="mailto:contact@lovenaturekrabi.com">contact@lovenaturekrabi.com</a><a class="fl" href="tel:+66964075194">+66964075194</a><a class="fl" href="https://wa.me/66964075194">WhatsApp</a><span class="fnote">211 Ao Nang, Mueang Krabi District, Krabi 81000, Thailand</span></div>
 </div>
 </div>
 <div class="foot-b">
 <span>© 2026 Love Nature Krabi Travel and Tour. All rights reserved.</span>
 <div class="foot-legal"><a class="fl" href="/privacy-policy">Privacy Policy</a><a class="fl" href="/terms-and-conditions">Terms &amp; Conditions</a></div>
-<a class="pjt" href="https://jaithaitravel.com" target="_blank" rel="noopener" aria-label="Jai Thai Verified, opens jaithaitravel.com"><svg viewBox="0 0 97 113.94" aria-hidden="true"><path fill="currentColor" d="M91.36,0H36.47V12.54H85.09V72.26a28.36,28.36,0,0,1-.59,5.79c-.08.41-.16.83-.28,1.24a28.63,28.63,0,0,1-4,9,.67.67,0,0,0-.09.14c-.21.31-.42.63-.66.94s-.48.65-.75,1-.47.59-.72.88l-.14.16c-.23.28-.48.55-.74.81a10.22,10.22,0,0,1-.86.88c-.29.3-.59.58-.89.84s-.6.54-.92.79l0,0c-.3.25-.61.49-.93.73s-.65.49-1,.72c-.66.46-1.34.9-2,1.3a31.6,31.6,0,0,1-3.35,1.66l-1,.37c-.24.09-.48.18-.73.25a7.62,7.62,0,0,1-.88.3l-.49.14c-.29.09-.57.18-.86.24a2,2,0,0,1-.23.06c-.39.1-.79.19-1.18.27s-.8.16-1.2.22-1,.15-1.49.2a27.63,27.63,0,0,1-3.16.18H53.66a42.48,42.48,0,0,1-10.31-1.23l-1.18-.31-.74-.21h0l-1.24-.39-1.32-.45a49.46,49.46,0,0,1-9.4-4.62c-.79-.49-1.56-1-2.34-1.59a53.49,53.49,0,0,1-8.44-7.53l-.48-.51c-3-3.56-4.7-6.74-5.4-10a12.23,12.23,0,0,1,1.82-9.29,10.52,10.52,0,0,1,6.69-4.74c2.75-.54,6.37-.52,10.12,4.33q.21.27.39.54l.3.43a6.27,6.27,0,0,0,9.76.56c.45-.5.89-1,1.32-1.52a20.85,20.85,0,0,1,1.88-2,9.55,9.55,0,0,1,8.49-2.32,10.62,10.62,0,0,1,7.35,6.27A12.45,12.45,0,0,1,60.66,78c-1,2.17-7.14,10.23-11.49,15.57a33.31,33.31,0,0,0,4.49.29H55c.39,0,.73,0,1,0a21.29,21.29,0,0,0,11.36-3.26A55.74,55.74,0,0,0,72,83.42a25.21,25.21,0,0,0,.38-21.78A23.11,23.11,0,0,0,56.24,48.29,22.08,22.08,0,0,0,37.35,53a21.08,21.08,0,0,0-18.47-4.72A23,23,0,0,0,4.13,58.4,24.92,24.92,0,0,0,.54,77.23c1.17,5.36,3.75,10.29,8.17,15.51l.16.2.57.61a65.16,65.16,0,0,0,13.35,11.26c13.42,8.43,25,9.13,30.72,9.13l1.72,0H56A41.72,41.72,0,0,0,97.63,72.26V0Z"></path></svg><span class="jtb-name"><b>Jai Thai</b> <span>Verified</span></span></a>
+<a class="foot-pjt" href="https://jaithaitravel.com" target="_blank" rel="noopener"><svg viewBox="0 0 97 113.94" aria-hidden="true"><path fill="currentColor" d="M91.36,0H36.47V12.54H85.09V72.26a28.36,28.36,0,0,1-.59,5.79c-.08.41-.16.83-.28,1.24a28.63,28.63,0,0,1-4,9,.67.67,0,0,0-.09.14c-.21.31-.42.63-.66.94s-.48.65-.75,1-.47.59-.72.88l-.14.16c-.23.28-.48.55-.74.81a10.22,10.22,0,0,1-.86.88c-.29.3-.59.58-.89.84s-.6.54-.92.79l0,0c-.3.25-.61.49-.93.73s-.65.49-1,.72c-.66.46-1.34.9-2,1.3a31.6,31.6,0,0,1-3.35,1.66l-1,.37c-.24.09-.48.18-.73.25a7.62,7.62,0,0,1-.88.3l-.49.14c-.29.09-.57.18-.86.24a2,2,0,0,1-.23.06c-.39.1-.79.19-1.18.27s-.8.16-1.2.22-1,.15-1.49.2a27.63,27.63,0,0,1-3.16.18H53.66a42.48,42.48,0,0,1-10.31-1.23l-1.18-.31-.74-.21h0l-1.24-.39-1.32-.45a49.46,49.46,0,0,1-9.4-4.62c-.79-.49-1.56-1-2.34-1.59a53.49,53.49,0,0,1-8.44-7.53l-.48-.51c-3-3.56-4.7-6.74-5.4-10a12.23,12.23,0,0,1,1.82-9.29,10.52,10.52,0,0,1,6.69-4.74c2.75-.54,6.37-.52,10.12,4.33q.21.27.39.54l.3.43a6.27,6.27,0,0,0,9.76.56c.45-.5.89-1,1.32-1.52a20.85,20.85,0,0,1,1.88-2,9.55,9.55,0,0,1,8.49-2.32,10.62,10.62,0,0,1,7.35,6.27A12.45,12.45,0,0,1,60.66,78c-1,2.17-7.14,10.23-11.49,15.57a33.31,33.31,0,0,0,4.49.29H55c.39,0,.73,0,1,0a21.29,21.29,0,0,0,11.36-3.26A55.74,55.74,0,0,0,72,83.42a25.21,25.21,0,0,0,.38-21.78A23.11,23.11,0,0,0,56.24,48.29,22.08,22.08,0,0,0,37.35,53a21.08,21.08,0,0,0-18.47-4.72A23,23,0,0,0,4.13,58.4,24.92,24.92,0,0,0,.54,77.23c1.17,5.36,3.75,10.29,8.17,15.51l.16.2.57.61a65.16,65.16,0,0,0,13.35,11.26c13.42,8.43,25,9.13,30.72,9.13l1.72,0H56A41.72,41.72,0,0,0,97.63,72.26V0Z"></path></svg>Powered by Jai Thai</a>
 </div>
 </div>
 </footer>
