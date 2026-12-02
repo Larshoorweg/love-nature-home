@@ -15,27 +15,27 @@
 
 ## Key pages
 
-- [Home](https://lovenaturekrabi.com/): overview of the tours, who they suit, reviews and how booking works
-- [About Us](https://lovenaturekrabi.com/about): the founder's story, the team, licence and insurance
-- [Destinations](https://lovenaturekrabi.com/destinations): the eleven places around Krabi with local advice on choosing between them
-- [FAQs](https://lovenaturekrabi.com/faqs): booking, payment, cancellation, hotel pickup, weather, what to bring, children and safety
-- [Contact](https://lovenaturekrabi.com/contact): WhatsApp, phone, email and a contact form
+- [Home](https://www.lovenaturekrabi.com/): overview of the tours, who they suit, reviews and how booking works
+- [About Us](https://www.lovenaturekrabi.com/about): the founder's story, the team, licence and insurance
+- [Destinations](https://www.lovenaturekrabi.com/destinations): the eleven places around Krabi with local advice on choosing between them
+- [FAQs](https://www.lovenaturekrabi.com/faqs): booking, payment, cancellation, hotel pickup, weather, what to bring, children and safety
+- [Contact](https://www.lovenaturekrabi.com/contact): WhatsApp, phone, email and a contact form
 
 ## Destination guides
 
-- [4 Islands](https://lovenaturekrabi.com/destinations/4-islands)
-- [Ao Nang](https://lovenaturekrabi.com/destinations/ao-nang)
-- [Ao Thalane Mangrove](https://lovenaturekrabi.com/destinations/ao-thalane-mangrove)
-- [Hong Islands](https://lovenaturekrabi.com/destinations/hong-islands)
-- [Khao Lak](https://lovenaturekrabi.com/destinations/khao-lak)
-- [Klang Cave](https://lovenaturekrabi.com/destinations/klang-cave)
-- [Klong Muang](https://lovenaturekrabi.com/destinations/klong-muang)
-- [Koh Phi Phi Islands](https://lovenaturekrabi.com/destinations/koh-phi-phi-islands)
-- [Railay Beach](https://lovenaturekrabi.com/destinations/railay-beach)
-- [Surin Islands](https://lovenaturekrabi.com/destinations/surin-islands)
-- [Tiger Cave Temple](https://lovenaturekrabi.com/destinations/tiger-cave-temple)
+- [4 Islands](https://www.lovenaturekrabi.com/destinations/4-islands)
+- [Ao Nang](https://www.lovenaturekrabi.com/destinations/ao-nang)
+- [Ao Thalane Mangrove](https://www.lovenaturekrabi.com/destinations/ao-thalane-mangrove)
+- [Hong Islands](https://www.lovenaturekrabi.com/destinations/hong-islands)
+- [Khao Lak](https://www.lovenaturekrabi.com/destinations/khao-lak)
+- [Klang Cave](https://www.lovenaturekrabi.com/destinations/klang-cave)
+- [Klong Muang](https://www.lovenaturekrabi.com/destinations/klong-muang)
+- [Koh Phi Phi Islands](https://www.lovenaturekrabi.com/destinations/koh-phi-phi-islands)
+- [Railay Beach](https://www.lovenaturekrabi.com/destinations/railay-beach)
+- [Surin Islands](https://www.lovenaturekrabi.com/destinations/surin-islands)
+- [Tiger Cave Temple](https://www.lovenaturekrabi.com/destinations/tiger-cave-temple)
 
 ## Policies
 
-- [Privacy Policy](https://lovenaturekrabi.com/privacy-policy)
-- [Terms and Conditions](https://lovenaturekrabi.com/terms-and-conditions)
+- [Privacy Policy](https://www.lovenaturekrabi.com/privacy-policy)
+- [Terms and Conditions](https://www.lovenaturekrabi.com/terms-and-conditions)

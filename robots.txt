@@ -19,4 +19,4 @@ User-agent: Google-Extended
 Allow: /
 Disallow: /api/
 
-Sitemap: https://lovenaturekrabi.com/sitemap.xml
+Sitemap: https://www.lovenaturekrabi.com/sitemap.xml
