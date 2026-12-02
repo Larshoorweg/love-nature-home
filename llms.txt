@@ -20,6 +20,7 @@
 - [Destinations](https://www.lovenaturekrabi.com/destinations): the eleven places around Krabi with local advice on choosing between them
 - [FAQs](https://www.lovenaturekrabi.com/faqs): booking, payment, cancellation, hotel pickup, weather, what to bring, children and safety
 - [Contact](https://www.lovenaturekrabi.com/contact): WhatsApp, phone, email and a contact form
+- [Blog](https://www.lovenaturekrabi.com/blog): the Krabi travel guide with practical local tips
 
 ## Destination guides
 

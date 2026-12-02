@@ -2,8 +2,7 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "redirects": [
-    { "source": "/blog", "destination": "/", "permanent": false },
-    { "source": "/blog/:path*", "destination": "/", "permanent": false },
+    { "source": "/blog/:path*", "destination": "/blog", "permanent": false },
     { "source": "/discover-the-magic-of-bioluminescent-plankton-in-krabi", "destination": "/destinations/4-islands", "permanent": false },
     { "source": "/your-ultimate-guide-to-krabi-thailand-night-market-experience", "destination": "/destinations/ao-nang", "permanent": false },
     { "source": "/exploring-temples-in-krabi-history-culture-and-beauty", "destination": "/destinations/tiger-cave-temple", "permanent": false },
