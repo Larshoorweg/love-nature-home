@@ -241,6 +241,10 @@ a{color:#2E5C43}a:hover{color:#1F4330}
 .suit:hover{background:#FFFAF3;padding-left:16px;padding-right:16px}
 .suit-if{font-size:.9375rem;color:#51626D}
 .suit-go{font-family:'Antonio','Arial Narrow',sans-serif;font-weight:700;text-transform:uppercase;font-size:clamp(1.5rem,3cqi,2rem);line-height:1.1;color:#2C4F6B}
+.suit{position:relative}
+.suit-go a{color:inherit;text-decoration:none;background:linear-gradient(currentColor,currentColor) left bottom/0 2px no-repeat;transition:background-size .3s ease}
+.suit-go a:hover,.suit-go a:focus-visible,.suit:hover .suit-a{background-size:100% 2px}
+.suit-a::after{content:'';position:absolute;inset:0}
 .suit-why{font-size:.9375rem;color:#3A4A55}
 .suit-why b{font-weight:600;color:#2E5C43}
 
@@ -645,11 +649,11 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <p class="muted" data-rv="1" style="transition-delay: .18s">Still not sure? Message us and tell us who is travelling. We will say which one we would pick, and why.</p>
 </div>
 <div class="suit-list">
-<div class="suit" data-rv="1"><span class="suit-if">First time in Krabi?</span><span class="suit-go">4 Islands by longtail</span><span class="suit-why">The best-known trip here. <b>Good to know:</b> in high season you will share the beaches with other boats.</span></div>
-<div class="suit" data-rv="1"><span class="suit-if">Want the most sea in one day?</span><span class="suit-go">Hong Island and 4 Islands by speedboat</span><span class="suit-why">Both island groups in one day. <b>Good to know:</b> it is also our longest day out in Krabi.</span></div>
-<div class="suit" data-rv="1"><span class="suit-if">Prefer paddling to beach time?</span><span class="suit-go">Ao Thalane kayaking</span><span class="suit-why">Mangroves and lagoons, by kayak. <b>Good to know:</b> you paddle yourself, so come ready to use your arms.</span></div>
-<div class="suit" data-rv="1"><span class="suit-if">Not keen on a sea crossing?</span><span class="suit-go">ATV or Klang Cave</span><span class="suit-why">The ATV ride and the Tham Khlang Cave day both stay on the mainland. <b>Good to know:</b> the cave day ends with a swim at the Blue Lagoon.</span></div>
-<div class="suit" data-rv="1"><span class="suit-if">Here for the snorkelling, with a spare day?</span><span class="suit-go">Surin Islands</span><span class="suit-why">Starts in Khao Lak, with pickup from Khao Lak hotels. <b>Good to know:</b> the speedboat crossing takes about an hour and a half each way, so it is a full day.</span></div>
+<div class="suit" data-rv="1"><span class="suit-if">First time in Krabi?</span><span class="suit-go"><a class="suit-a" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tour/krabi-4-islands-longtail-boat-tour-with-snorkeling-and-thai-lunch">4 Islands by longtail</a></span><span class="suit-why">The best-known trip here. <b>Good to know:</b> in high season you will share the beaches with other boats.</span></div>
+<div class="suit" data-rv="1"><span class="suit-if">Want the most sea in one day?</span><span class="suit-go"><a class="suit-a" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tour/krabi-hong-island-4-islands-tour-by-speedboat-with-snorkeling">Hong Island and 4 Islands by speedboat</a></span><span class="suit-why">Both island groups in one day. <b>Good to know:</b> it is also our longest day out in Krabi.</span></div>
+<div class="suit" data-rv="1"><span class="suit-if">Prefer paddling to beach time?</span><span class="suit-go"><a class="suit-a" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tour/krabi-kayaking-through-ao-thalanes-mangroves-and-hidden-lagoons">Ao Thalane kayaking</a></span><span class="suit-why">Mangroves and lagoons, by kayak. <b>Good to know:</b> you paddle yourself, so come ready to use your arms.</span></div>
+<div class="suit" data-rv="1"><span class="suit-if">Not keen on a sea crossing?</span><span class="suit-go"><a href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tour/krabi-1-hour-atv-adventure-through-mountain-trails-and-forest-paths">ATV</a> or <a href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tour/krabi-explore-tham-khlang-cave-and-swim-at-the-blue-lagoon">Klang Cave</a></span><span class="suit-why">The ATV ride and the Tham Khlang Cave day both stay on the mainland. <b>Good to know:</b> the cave day ends with a swim at the Blue Lagoon.</span></div>
+<div class="suit" data-rv="1"><span class="suit-if">Here for the snorkelling, with a spare day?</span><span class="suit-go"><a class="suit-a" href="https://love-nature-krabi-travel-and-tour.jaithaitravel.com/tour/khao-lak-surin-islands-3-spot-snorkeling-tour-moken-village-visit">Surin Islands</a></span><span class="suit-why">Starts in Khao Lak, with pickup from Khao Lak hotels. <b>Good to know:</b> the speedboat crossing takes about an hour and a half each way, so it is a full day.</span></div>
 </div>
 </div>
 </section>
