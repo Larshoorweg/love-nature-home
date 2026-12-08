@@ -146,16 +146,21 @@
       if (form.hasAttribute('data-busy')) return;
       var name = form.elements['f-name'];
       var email = form.elements['f-email'];
+      var phone = form.elements['f-wa'];
       var msg = form.elements['f-msg'];
       var okName = val('f-name').length > 1;
       var okEmail = /^[^@ ]+@[^@ ]+[.][^@ ]+$/.test(val('f-email'));
+      // phone: a country code (+ or 00) followed by 7 to 14 more digits; spaces, dashes and brackets are fine
+      var digits = val('f-wa').replace(/[ ().-]/g, '');
+      var okPhone = /^(?:[+]|00)[1-9][0-9]{7,14}$/.test(digits);
       var okMsg = val('f-msg').length > 4;
       mark(name, !okName);
       mark(email, !okEmail);
+      mark(phone, !okPhone);
       mark(msg, !okMsg);
-      if (!okName || !okEmail || !okMsg) {
-        say('err', 'Please add your name, a valid email address and a short message.');
-        var first = !okName ? name : (!okEmail ? email : msg);
+      if (!okName || !okEmail || !okPhone || !okMsg) {
+        say('err', (okName && okEmail && okMsg) ? 'Please add your phone number with its country code, for example +44 7700 900123.' : 'Please add your name, a valid email address, your phone number with country code and a short message.');
+        var first = !okName ? name : (!okEmail ? email : (!okPhone ? phone : msg));
         if (first && first.focus) first.focus();
         return;
       }
@@ -165,8 +170,6 @@
         name: val('f-name'),
         email: val('f-email'),
         phone: val('f-wa'),
-        tour: val('f-tour'),
-        dates: val('f-date'),
         message: val('f-msg'),
         company: val('company')
       });

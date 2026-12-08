@@ -510,6 +510,7 @@ a{color:#2E5C43}a:hover{color:#1F4330}
 .form h2{margin:0;font-weight:600;font-size:1.25rem}
 .f-row{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
 .f-field{display:flex;flex-direction:column;gap:6px}
+.f-wide{grid-column:1 / -1}
 .f-field label{font-size:.875rem;font-weight:500;color:#2C4F6B}
 .f-field label i{font-style:normal;font-weight:400;color:#5E737F}
 .f-field input,.f-field textarea{width:100%;min-height:52px;padding:14px 16px;border-radius:14px;border:1.5px solid #C9D3DA;background:#FFFFFF;font-family:inherit;font-size:1rem;color:#1F2D36;transition:border-color .25s ease,box-shadow .25s ease}
@@ -664,11 +665,9 @@ a.chip::after{content:"";position:absolute;left:0;right:0;top:-9px;bottom:-9px}
 <form class="form" data-rv="1" novalidate>
 <h2>Send us a message</h2>
 <div class="f-row">
-<div class="f-field"><label for="f-name">Your name</label><input id="f-name" name="f-name" type="text" placeholder="How should we call you?"></div>
-<div class="f-field"><label for="f-email">Email</label><input id="f-email" name="f-email" type="email" placeholder="So we can reply"></div>
-<div class="f-field"><label for="f-wa">Phone or WhatsApp number <i>(optional)</i></label><input id="f-wa" name="f-wa" type="tel" placeholder="If you prefer a message back there"></div>
-<div class="f-field"><label for="f-tour">Tour you are interested in <i>(optional)</i></label><input id="f-tour" name="f-tour" type="text" placeholder="If you already have one in mind"></div>
-<div class="f-field"><label for="f-date">Travel dates <i>(optional)</i></label><input id="f-date" name="f-date" type="text" placeholder="Roughly is fine"></div>
+<div class="f-field f-wide"><label for="f-name">Your name</label><input id="f-name" name="f-name" type="text" placeholder="How should we call you?" autocomplete="name"></div>
+<div class="f-field"><label for="f-email">Email</label><input id="f-email" name="f-email" type="email" placeholder="So we can reply" autocomplete="email" inputmode="email"></div>
+<div class="f-field"><label for="f-wa">Phone number</label><input id="f-wa" name="f-wa" type="tel" placeholder="With country code, for example +44 7700 900123" autocomplete="tel" inputmode="tel"></div>
 </div>
 <div class="f-field"><label for="f-msg">Your message</label><textarea id="f-msg" name="f-msg" placeholder="Tell us who is coming and what kind of day you have in mind"></textarea></div>
 <div class="f-foot">

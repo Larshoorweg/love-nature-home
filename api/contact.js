@@ -9,7 +9,7 @@
 //   CONTACT_FROM_NAME  optional. Defaults to "Love Nature Krabi Website".
 //   CONTACT_TO         optional. Defaults to contact@lovenaturekrabi.com.
 
-const MAX = { name: 120, email: 200, phone: 60, tour: 200, dates: 120, message: 5000 };
+const MAX = { name: 120, email: 200, phone: 60, message: 5000 };
 
 function clean(value, max) {
   return String(value == null ? '' : value).replace(/\r/g, '').trim().slice(0, max);
@@ -41,12 +41,12 @@ module.exports = async function handler(req, res) {
   const name = clean(body.name, MAX.name);
   const email = clean(body.email, MAX.email);
   const phone = clean(body.phone, MAX.phone);
-  const tour = clean(body.tour, MAX.tour);
-  const dates = clean(body.dates, MAX.dates);
   const message = clean(body.message, MAX.message);
 
   const emailOk = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email);
-  if (name.length < 2 || !emailOk || message.length < 5) {
+  // phone: a country code (+ or 00) followed by 7 to 14 more digits
+  const phoneOk = /^(?:\+|00)[1-9][0-9]{7,14}$/.test(phone.replace(/[ ().-]/g, ''));
+  if (name.length < 2 || !emailOk || !phoneOk || message.length < 5) {
     return res.status(422).json({ ok: false, error: 'invalid_fields' });
   }
 
@@ -62,9 +62,7 @@ module.exports = async function handler(req, res) {
   const rows = [
     ['Name', name],
     ['Email', email],
-    ['Phone or WhatsApp', phone || 'Not given'],
-    ['Tour of interest', tour || 'Not given'],
-    ['Travel dates', dates || 'Not given'],
+    ['Phone', phone],
   ];
   const text = rows.map(([k, v]) => `${k}: ${v}`).join('\n') + `\n\nMessage:\n${message}\n`;
   const html =
