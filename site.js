@@ -141,26 +141,55 @@
       var el = form.elements[id];
       return el ? String(el.value || '').trim() : '';
     };
+    // Country code dropdown: the list shows "Country (+code)", the closed field shows just the code
+    var ccSel = form.elements['f-cc'];
+    if (ccSel) {
+      var ccFull = function () {
+        for (var i = 0; i < ccSel.options.length; i++) {
+          var o = ccSel.options[i];
+          if (o.getAttribute('data-l')) o.textContent = o.getAttribute('data-l');
+        }
+      };
+      var ccShort = function () {
+        var o = ccSel.options[ccSel.selectedIndex];
+        if (o && o.value) o.textContent = o.value;
+        ccSel.classList.toggle('f-empty', !ccSel.value);
+      };
+      ccSel.addEventListener('mousedown', ccFull);
+      ccSel.addEventListener('touchstart', ccFull, { passive: true });
+      ccSel.addEventListener('keydown', ccFull);
+      ccSel.addEventListener('change', ccShort);
+      ccSel.addEventListener('change', function () { if (ccSel.value) ccSel.removeAttribute('aria-invalid'); });
+      ccSel.addEventListener('blur', ccShort);
+      form.addEventListener('reset', function () { setTimeout(function () { ccFull(); ccShort(); }, 0); });
+      ccShort();
+    }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (form.hasAttribute('data-busy')) return;
       var name = form.elements['f-name'];
       var email = form.elements['f-email'];
       var phone = form.elements['f-wa'];
+      var cc = form.elements['f-cc'];
       var msg = form.elements['f-msg'];
       var okName = val('f-name').length > 1;
       var okEmail = /^[^@ ]+@[^@ ]+[.][^@ ]+$/.test(val('f-email'));
-      // phone: a country code (+ or 00) followed by 7 to 14 more digits; spaces, dashes and brackets are fine
-      var digits = val('f-wa').replace(/[ ().-]/g, '');
-      var okPhone = /^(?:[+]|00)[1-9][0-9]{7,14}$/.test(digits);
+      // phone: the country code from the dropdown plus the number typed (a leading 0 is dropped).
+      // A number typed in full with + or 00 is accepted as it is.
+      var typed = val('f-wa').replace(/[ ().-]/g, '');
+      var full = /^(?:[+]|00)/.test(typed) ? typed : (val('f-cc') + typed.replace(/^0+/, ''));
+      var okPhone = /^(?:[+]|00)[1-9][0-9]{7,14}$/.test(full);
+      var okCode = /^(?:[+]|00)/.test(typed) || val('f-cc') !== '';
+      var phoneOut = /^(?:[+]|00)/.test(typed) ? val('f-wa') : (val('f-cc') + ' ' + val('f-wa').replace(/^0+/, ''));
       var okMsg = val('f-msg').length > 4;
       mark(name, !okName);
       mark(email, !okEmail);
-      mark(phone, !okPhone);
+      mark(phone, !okPhone && okCode);
+      if (cc) mark(cc, !okCode);
       mark(msg, !okMsg);
       if (!okName || !okEmail || !okPhone || !okMsg) {
-        say('err', (okName && okEmail && okMsg) ? 'Please add your phone number with its country code, for example +44 7700 900123.' : 'Please add your name, a valid email address, your phone number with country code and a short message.');
-        var first = !okName ? name : (!okEmail ? email : (!okPhone ? phone : msg));
+        say('err', (okName && okEmail && okMsg) ? (okCode ? 'Please check your phone number.' : 'Please choose your country code.') : 'Please add your name, a valid email address, your phone number with country code and a short message.');
+        var first = !okName ? name : (!okEmail ? email : (!okPhone ? (okCode ? phone : cc) : msg));
         if (first && first.focus) first.focus();
         return;
       }
@@ -169,7 +198,7 @@
       var payload = JSON.stringify({
         name: val('f-name'),
         email: val('f-email'),
-        phone: val('f-wa'),
+        phone: phoneOut,
         message: val('f-msg'),
         company: val('company')
       });
